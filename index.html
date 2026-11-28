@@ -1,81 +1,209 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Alexander Brillinger</title>
     <!-- CSS-->
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
     <!-- GOOGLE FONTS -->
-   <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Permanent+Marker&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Permanent+Marker&display=swap" rel="stylesheet">
     <!-- FONT AWASOME -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
+
 <body>
-    <header>
+    <header id="home">
         <nav>
-            <div id="logo">
-                <a href="/" id="logo-icon"><i class="fa-solid fa-code"></i></a>
-                <div id="logo-name">
+            <div class="logo">
+                <a href="/" class="logo-icon"><i class="fa-solid fa-code"></i></a>
+                <div class="logo-name">
                     Alexander_Brillinger.html
                 </div>
             </div>
-            <ul id="nav-liste">
+            <ul class="nav-liste">
                 <li><a href=""><span class="green"><i class="fa-solid fa-terminal"></i></span> Home</a></li>
                 <li><a href="#about"><span class="green"><i class="fa-solid fa-terminal"></i></span> About</a></li>
                 <li><a href="#stack"><span class="green"><i class="fa-solid fa-terminal"></i></span> Stack</a></li>
-                <li><a href=""><span class="green"><i class="fa-solid fa-terminal"></i></span> Projects</a></li>
-                <li><a href=""><span class="green"><i class="fa-solid fa-terminal"></i></span> Links</a></li>
+                <li><a href="Projects"><span class="green"><i class="fa-solid fa-terminal"></i></span> Projects</a></li>
+                <li><a href="#links"><span class="green"><i class="fa-solid fa-terminal"></i></span> Links</a></li>
             </ul>
-<!--             <ul id="nav-liste">
-                <li><a href=""><span class="green">&gt;_</span>Home</a></li>
-                <li><a href=""><span class="green">&gt;_</span>About</a></li>
-                <li><a href=""><span class="green">&gt;_</span>Projects</a></li>
-                <li><a href=""><span class="green">&gt;_</span>Contact</a></li>
-                <li><a href=""><span class="green">&gt;_</span>Links</a></li>
-            </ul> -->
         </nav>
-        <div id="hero">
-            <h1>Hello,<br> I'm <span class="green" class="textmarker">Alexander!</span></h1>
+        <div class="hero">
+            <h1>Hello,<br> I'm <span class="green">Alexander!</span></h1>
             <div>
-            <p><span class="green">&lt;p&gt;</span>I’m a student currently training to become a full-stack developer. I live near Linz and enjoy building web applications. In my free time, I like programming, playing football, skiing and riding motorcycles.<span class="green">&lt;/p&gt;</span>
-            </p>
-            <button class="contact-button"><span class="green"><i class="fa-solid fa-terminal"></i></span></i>Contact me</button>
+                <p><span class="green">&lt;p&gt;</span>I’m a student currently training to become a full-stack
+                    developer. I live near Linz and enjoy building web applications. In my free time, I like
+                    programming, playing football, skiing and riding motorcycles.<span class="green">&lt;/p&gt;</span>
+                </p>
+                <button class="contact-button" onclick="location.href='mailto:alexander.brillinger@icloud.com'"><span class="green"><i
+                            class="fa-solid fa-terminal"></i></span></i>Contact me</button>
             </div>
             <br>
-            <a href=""></a>
+            <a href="#home" class="back"><i class="fa-solid fa-circle-chevron-up"></i></a>
         </div>
-    </header>   
-
-    <section class="about" id="about">
-        <div class="mid">
+    </header>
+    <div class="black-bg">
+        <section class="about mid" id="about">
             <header>
                 <h2><span class="green"><i class="fa-solid fa-terminal"></i></span> About</h2>
                 <hr class="about-line">
             </header>
             <div class="about-grid">
-                <div class="about-card">
-                    <p>Hi, Im <span class="green">Alexander</span></p>                                 <img src="profile-icon.jpg" alt="">
-                </div>
+                <img src="profile-icon.jpg" alt="">
                 <div class="about-description">
-                    <p>I am a student and an aspiring full-stack developer based near Linz, Austria. I enjoy building websites and learning new web technologies like HTML, CSS, and JavaScript.<br><br>
-        In my free time, I work on personal coding projects to improve my skills and try out new ideas. I also enjoy running and play football for ASKÖ Luftenberg.<br><br>        Besides programming and sports, I am interested in motorcycles and cars. I also ride a Beta RR 50 and enjoy spending time with vehicles in general.<br><br>
-        My hobbies include programming, football, running, skiing, motorcycles, and cars, and I’m always looking to improve as a developer.</p>
+                    <p>I am a student and an aspiring full-stack developer based near Linz, Austria. I enjoy building
+                        websites and learning new web technologies like HTML, CSS, and JavaScript.<br><br>
+                        In my free time, I work on personal coding projects to improve my skills and try out new ideas.
+                        I also enjoy running and play football for ASKÖ Luftenberg.<br><br> Besides programming and
+                        sports, I am interested in motorcycles and cars. I also ride a Beta RR 50 and enjoy spending
+                        time with vehicles in general.<br><br> My hobbies include programming, football, running,
+                        skiing, motorcycles, and cars, and I’m always looking to improve as a developer.</p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="stack" id="stack">
-        <i class="fa-brands fa-stack-overflow"></i>
-    </section>
+        <section class="stack mid" id="stack">
+            <h2><span class="green"><i class="fa-brands fa-stack-overflow"></i></span> My Stack</h2>
+            <div class="stack-grid">
+                <h3>FRONTEND</h3>
+                <div class="stack-flex">
+                    <div class="stack-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="0.71em" height="1em" viewBox="0 0 256 361">
+                            <path d="M0 0h256v361H0z" fill="none" />
+                            <path fill="#e44d26"
+                                d="m255.555 70.766l-23.241 260.36l-104.47 28.962l-104.182-28.922L.445 70.766z" />
+                            <path fill="#f16529" d="m128 337.95l84.417-23.403l19.86-222.49H128z" />
+                            <path fill="#ebebeb"
+                                d="M82.82 155.932H128v-31.937H47.917l.764 8.568l7.85 88.01H128v-31.937H85.739zm7.198 80.61h-32.06l4.474 50.146l65.421 18.16l.147-.04V271.58l-.14.037l-35.568-9.604z" />
+                            <path
+                                d="M24.18 0h16.23v16.035h14.847V0h16.231v48.558h-16.23v-16.26H40.411v16.26h-16.23V0M92.83 16.103H78.544V0h44.814v16.103h-14.295v32.455h-16.23V16.103zM130.47 0h16.923l10.41 17.062L168.203 0h16.93v48.558h-16.164V24.49l-11.166 17.265h-.28L146.35 24.49v24.068h-15.88zm62.74 0h16.235v32.508h22.824v16.05h-39.06z" />
+                            <path fill="#fff"
+                                d="M127.89 220.573h39.327l-3.708 41.42l-35.62 9.614v33.226l65.473-18.145l.48-5.396l7.506-84.08l.779-8.576H127.89zm0-64.719v.078h77.143l.64-7.178l1.456-16.191l.763-8.568H127.89z" />
+                        </svg>
+                        <span>HTML</span>
+                    </div>
+                    <div class="stack-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 128 128">
+                            <path d="M0 0h128v128H0z" fill="none" />
+                            <path fill="#639"
+                                d="M0 0h107.52C118.831 0 128 9.168 128 20.48v87.04c0 11.312-9.168 20.48-20.48 20.48H20.48C9.169 128 0 118.832 0 107.52Z" />
+                            <path fill="#fff"
+                                d="M45.836 117.762c-8.219-.008-13.293-4.64-13.195-13.16V83.05q0-6.481 3.793-9.852c4.543-4.379 15.082-4.644 19.53.067c2.743 2.417 3.778 7.355 3.532 11.964H50.06c.074-1.808-.024-4.554-1.09-5.586c-1.383-1.87-5.035-1.652-6.004.297c-.594 1.059-.89 2.621-.89 4.696v18.71q0 5.884 4.09 5.95q1.914-.001 2.905-1.39c.918-1.099 1.063-3.528.989-5.29h9.437c.645 8.969-4.652 15.254-13.66 15.144Zm29.957 0c-9.11.125-13.184-6.36-12.934-15.145h8.91c-.25 3.832 1.067 7.32 4.223 7.078q2.11 0 2.969-1.324c1.086-1.613 1.293-6.265-.266-8.066c-1.085-1.735-4.996-3.266-7.058-4.297q-4.423-2.115-6.367-5.027c-2.93-4.305-2.657-13.754 1.449-17.586c3.992-4.727 14.414-4.942 18.41-.098c2.465 2.496 3.54 7.41 3.332 11.934h-8.578c.074-1.86-.102-4.86-.824-5.95q-.762-1.39-2.871-1.39q-3.762.001-3.762 4.496c.027 3.18 1.27 4.488 4.16 5.816c3.742 1.453 8.5 3.938 10.227 6.942c5.144 9.16 1.613 23.148-11.02 22.613Zm28.77 0c-9.11.125-13.184-6.36-12.934-15.145h8.91c-.25 3.832 1.066 7.32 4.223 7.078q2.108 0 2.969-1.324c1.085-1.613 1.289-6.265-.266-8.066c-1.086-1.735-4.996-3.266-7.059-4.297q-4.423-2.115-6.367-5.027c-2.93-4.305-2.656-13.754 1.45-17.586c3.992-4.727 14.413-4.942 18.41-.098c2.464 2.496 3.539 7.41 3.332 11.934h-8.579c.07-1.86-.101-4.86-.824-5.95q-.762-1.39-2.87-1.39q-3.763.001-3.763 4.496c.028 3.18 1.27 4.488 4.16 5.816c3.743 1.453 8.5 3.938 10.227 6.942c5.145 9.16 1.614 23.148-11.02 22.613Z" />
+                        </svg>
+                        <span>CSS</span>
+                    </div>  
+                    <div class="stack-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256">
+                            <path d="M0 0h256v256H0z" fill="none" />
+                            <path fill="#f7df1e" d="M0 0h256v256H0z" />
+                            <path
+                                d="m67.312 213.932l19.59-11.856c3.78 6.701 7.218 12.371 15.465 12.371c7.905 0 12.89-3.092 12.89-15.12v-81.798h24.057v82.138c0 24.917-14.606 36.259-35.916 36.259c-19.245 0-30.416-9.967-36.087-21.996m85.07-2.576l19.588-11.341c5.157 8.421 11.859 14.607 23.715 14.607c9.969 0 16.325-4.984 16.325-11.858c0-8.248-6.53-11.17-17.528-15.98l-6.013-2.58c-17.357-7.387-28.87-16.667-28.87-36.257c0-18.044 13.747-31.792 35.228-31.792c15.294 0 26.292 5.328 34.196 19.247l-18.732 12.03c-4.125-7.389-8.591-10.31-15.465-10.31c-7.046 0-11.514 4.468-11.514 10.31c0 7.217 4.468 10.14 14.778 14.608l6.014 2.577c20.45 8.765 31.963 17.7 31.963 37.804c0 21.654-17.012 33.51-39.867 33.51c-22.339 0-36.774-10.654-43.819-24.574" />
+                        </svg>
+                        <span>JavaScript</span>
+                    </div >
+                </div>
+            </div>
 
-<!--     <details>
-        <summary>Dsda</summary>
-        sdasd
-    </details>
-     -->
+            
+            <div class="stack-grid">
+                <h3>BACKEND</h3>
+                <div class="stack-flex">
+                    <div class="stack-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="1.9em" height="1em" viewBox="0 0 256 135">
+                            <path d="M0 0h256v135H0z" fill="none" />
+                            <defs>
+                                <radialGradient id="SVGCUqixdHg" cx=".837" cy="-125.811" r="363.057"
+                                    gradientTransform="translate(76.464 81.918)scale(.463)"
+                                    gradientUnits="userSpaceOnUse">
+                                    <stop offset="0" stop-color="#fff" />
+                                    <stop offset=".5" stop-color="#4c6b97" />
+                                    <stop offset="1" stop-color="#231f20" />
+                                </radialGradient>
+                            </defs>
+                            <ellipse cx="128" cy="67.3" fill="url(#SVGCUqixdHg)" rx="128" ry="67.3" />
+                            <ellipse cx="128" cy="67.3" fill="#6181b6" rx="123" ry="62.3" />
+                            <path fill="#fff"
+                                d="m152.9 87.5l6.1-31.4c1.4-7.1.2-12.4-3.4-15.7c-3.5-3.2-9.5-4.8-18.3-4.8h-10.6l3-15.6c.1-.6 0-1.2-.4-1.7s-.9-.7-1.5-.7h-14.6c-1 0-1.8.7-2 1.6l-6.5 33.3c-.6-3.8-2-7-4.4-9.6c-4.3-4.9-11-7.4-20.1-7.4H52.1c-1 0-1.8.7-2 1.6L37 104.7c-.1.6 0 1.2.4 1.7s.9.7 1.5.7h14.7c1 0 1.8-.7 2-1.6l3.2-16.3h10.9c5.7 0 10.6-.6 14.3-1.8q5.85-1.95 10.5-6.3c2.5-2.3 4.6-4.9 6.2-7.7l-2.6 13.5c-.1.6 0 1.2.4 1.7s.9.7 1.5.7h14.6c1 0 1.8-.7 2-1.6l7.2-37h10c4.3 0 5.5.8 5.9 1.2c.3.3.9 1.5.2 5.2L134.1 87c-.1.6 0 1.2.4 1.7s.9.7 1.5.7h15c.9-.3 1.7-1 1.9-1.9m-67.6-26c-.9 4.7-2.6 8.1-5.1 10s-6.6 2.9-12 2.9h-6.5l4.7-24.2h8.4c6.2 0 8.7 1.3 9.7 2.4c1.3 1.6 1.6 4.7.8 8.9m130-18.6c-4.3-4.9-11-7.4-20.1-7.4h-28.3c-1 0-1.8.7-2 1.6l-13.1 67.5c-.1.6 0 1.2.4 1.7s.9.7 1.5.7h14.7c1 0 1.8-.7 2-1.6l3.2-16.3h10.9c5.7 0 10.6-.6 14.3-1.8q5.85-1.95 10.5-6.3c2.6-2.4 4.8-5.1 6.4-8s2.8-6.1 3.5-9.6c1.7-8.7.4-15.5-3.9-20.5M200 61.5c-.9 4.7-2.6 8.1-5.1 10s-6.6 2.9-12 2.9h-6.5l4.7-24.2h8.4c6.2 0 8.7 1.3 9.7 2.4c1.4 1.6 1.7 4.7.8 8.9" />
+                            <path fill="#000004"
+                                d="M74.8 48.2c5.6 0 9.3 1 11.2 3.1s2.3 5.6 1.3 10.6c-1 5.2-3 9-5.9 11.2q-4.35 3.3-13.2 3.3h-8.9l5.5-28.2zM39 105h14.7l3.5-17.9h12.6c5.6 0 10.1-.6 13.7-1.8s6.8-3.1 9.8-5.9q3.75-3.45 6-7.5c1.5-2.7 2.6-5.7 3.2-9c1.6-8 .4-14.2-3.5-18.7s-10.1-6.7-18.6-6.7H52.1zm74.3-85.4h14.6l-3.5 17.9h13c8.2 0 13.8 1.4 16.9 4.3s4 7.5 2.8 13.9L151 87.1h-14.8l5.8-29.9c.7-3.4.4-5.7-.7-6.9s-3.6-1.9-7.3-1.9h-11.7l-7.5 38.7h-14.6zm76.2 28.6c5.6 0 9.3 1 11.2 3.1s2.3 5.6 1.3 10.6c-1 5.2-3 9-5.9 11.2q-4.35 3.3-13.2 3.3H174l5.5-28.2zM153.7 105h14.7l3.5-17.9h12.6c5.6 0 10.1-.6 13.7-1.8s6.8-3.1 9.8-5.9q3.75-3.45 6-7.5c1.5-2.7 2.6-5.7 3.2-9c1.6-8 .4-14.2-3.5-18.7s-10.1-6.7-18.6-6.7h-28.3z" />
+                        </svg>
+                        <span>PHP </span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stack-grid">
+                <h3>TOOLS</h3>
+                <div class="stack-flex">
+                    <div class="stack-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
+                            <path d="M0 0h24v24H0z" fill="none" />
+                            <path fill="currentColor"
+                                d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5c.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34c-.46-1.16-1.11-1.47-1.11-1.47c-.91-.62.07-.6.07-.6c1 .07 1.53 1.03 1.53 1.03c.87 1.52 2.34 1.07 2.91.83c.09-.65.35-1.09.63-1.34c-2.22-.25-4.55-1.11-4.55-4.92c0-1.11.38-2 1.03-2.71c-.1-.25-.45-1.29.1-2.64c0 0 .84-.27 2.75 1.02c.79-.22 1.65-.33 2.5-.33s1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02c.55 1.35.2 2.39.1 2.64c.65.71 1.03 1.6 1.03 2.71c0 3.82-2.34 4.66-4.57 4.91c.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2" />
+                        </svg>
+                        <span>Github</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects mid" id="projects">
+            <h2><span class="green"><i class="fa-regular fa-file"></i></span> Projects</h2>
+           <!--  <details>
+                <summary>Mehr anzeigen</summary>
+
+                <p>
+                    Dieser Text wird erst angezeigt,
+                    wenn man auf „Mehr anzeigen“ klickt.
+                </p>
+            </details> -->
+
+            <div class="projects-grid">
+                 <div class="project">
+                    <span class="project-number">PROJECT ⋅ 01</span>
+                    <h3>Tools'n Trinkets</h3>
+                    <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr,</p>
+                    <a href="#">View Project→</a>
+                 </div>
+                 <div class="project">
+                    <span class="project-number">PROJECT ⋅ 02</span>
+                    <h3>Baazar Calculator</h3>
+                    <p>A profit calculator for every flip in Hypixel SkyBlock.</p>
+                    <a href="#">View Project→</a>   
+                 </div>
+                 <div class="project">
+                    <span class="project-number">PROJECT ⋅ 03</span>
+                    <h3>Portfolio</h3>
+                    <p>This is my portfolio.</p>
+                    <a href="#">View Project→</a>
+                 </div>
+                 <div class="project">
+                    <span class="project-number">PROJECT ⋅ 04   </span>
+                    <h3>Tools'n Trinkets</h3>
+                    <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr,</p>
+                    <a href="#">View Project→</a>
+                 </div>
+            </div>
+        </section>  
+        <footer>
+            <section class="contacts mid" id="links">  
+                    <a href="formular.html">Contact me here</a>
+                    <p class="email"><i class="fa-regular fa-envelope"></i> alexander.brillinger@icloud.com</p>
+                    <p class="tel"><i class="fa-brands fa-whatsapp"></i> +43 676 814284445</p>
+                    <div class="social-buttons">
+                        <a href="https://github.com/BioGurke08" target="_blank"><i class="fa-brands fa-github"></i></a>
+                        <a href="" target="_blank"><i class="fa-brands fa-discord"></i></a>
+                        <a href="https://www.instagram.com/alexander.brillinger/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+            </section>
+        </footer>
+    </div>
 </body>
-</html>
+</html>  
